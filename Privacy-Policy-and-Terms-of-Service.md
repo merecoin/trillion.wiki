@@ -7,4 +7,9 @@
 3. We do not share this information with third parties.
 4. We are not responsible for the safety of this data.
 
+## Terms of Service for Facebook Trillion Airdrop Bot
 
+We do not have any specific requirements for users of our bot.
+This is very easy to understand:
+- You give the bot a TRLN-address.
+- Bot transfers you coins to this address.
